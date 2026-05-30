@@ -87,3 +87,6 @@ You can create it accessing [Google Cloud Console](https://console.cloud.google.
 - Thanks to [Mei Xuan](https://www.behance.net/meixuanloo) for helping with the Chinese translation of the extension.
 
 If you need any help, or want to become a Screenity expert, you can browse articles and guides in the [help center](https://help.screenity.io). You can also submit any feedback or ideas in this [form](https://tally.so/r/3ElpXq), or contact through [this page](https://help.screenity.io/contact)
+
+## Contributing
+Contributions are welcome! Please open an issue first for significant changes.
